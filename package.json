@@ -1,0 +1,84 @@
+{
+  "name": "dsh-xhs-cover-local",
+  "version": "0.1.6",
+  "private": true,
+  "description": "Create Xiaohongshu and WeChat Official Account covers from editable layout prompts, copy and optional reference images in DeepSeek Harness.",
+  "type": "module",
+  "dependencies": {
+    "sharp": "0.35.5"
+  },
+  "exports": {
+    ".": "./index.mjs",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./package.json": "./package.json"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-client-locale",
+        "@deepseek-ai/dsh-client-ui-layout",
+        "@deepseek-ai/dsh-client-ui-sidebar",
+        "@deepseek-ai/dsh-client-ui-renderer"
+      ]
+    }
+  },
+  "files": [
+    "README.md",
+    "client.js",
+    "cordis.patch.yml",
+    "cover.mjs",
+    "history.mjs",
+    "index.mjs",
+    "locale/en.json",
+    "locale/zh.json",
+    "templates/01.webp",
+    "templates/02.webp",
+    "templates/03.webp",
+    "templates/04.webp",
+    "templates/05.webp",
+    "templates/06.webp",
+    "templates/07.webp",
+    "templates/08.webp",
+    "templates/09.webp",
+    "templates/10.webp",
+    "templates/11.webp",
+    "templates/12.webp",
+    "templates/13.webp",
+    "templates/14.webp",
+    "templates/15.webp",
+    "templates/16.webp",
+    "templates/17.webp",
+    "templates/18.webp",
+    "templates/19.webp",
+    "templates/20.webp",
+    "templates/21.webp",
+    "templates/22.webp",
+    "templates/wx-01.webp",
+    "templates/wx-02.webp",
+    "templates/wx-03.webp",
+    "templates/wx-04.webp",
+    "templates/wx-05.webp",
+    "templates/wx-06.webp",
+    "templates/wx-07.webp",
+    "templates/wx-08.webp",
+    "templates/wx-09.webp",
+    "templates/wx-10.webp",
+    "templates/wx-11.webp",
+    "templates/wx-12.webp",
+    "templates/wx-13.webp",
+    "templates/wx-14.webp",
+    "templates/wx-15.webp",
+    "templates/wx-16.webp",
+    "templates/wx-17.webp",
+    "templates/wx-18.webp",
+    "templates/wx-19.webp",
+    "templates/wx-20.webp",
+    "wechat-catalog.mjs"
+  ]
+}
