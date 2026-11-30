@@ -23,3 +23,7 @@ dsh web
 3. 点击成品查看原图。在「生成历史」可按平台回看状态、参考图和结果。
 
 生成记录保存在当前 Harness profile 的 `xhs-cover/history.sqlite` 和 `wechat-cover/history.sqlite`。[模板目录](templates/)存放案例预览。[小红书基础版式参考](https://github.com/huangama666/xhs-cover-templates)。
+
+## 署名
+
+黄啊码负责此 Harness 插件的打包与维护，微信号为 `ama-huangama`。
